@@ -1,0 +1,4 @@
+moviepy
+requests
+pyttsx3
+google-api-python-client
